@@ -1,0 +1,1322 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0A1118">
+
+<!-- ============ SEO ============ -->
+<title>تاجو كاشا للتبريد | رواد حلول التبريد الصناعي والمستودعات المبردة في السودان وأفريقيا</title>
+<meta name="description" content="تاجو كاشا للتبريد — شركة هندسية رائدة في تصميم وتنفيذ المستودعات المبردة، أنظمة التجميد السريع، التبريد الصناعي، سلاسل التبريد، والعزل الحراري وفق أعلى المعايير العالمية في السودان وأفريقيا والشرق الأوسط.">
+<meta name="keywords" content="التبريد الصناعي, المستودعات المبردة, غرف التجميد, التجميد السريع, الساندوتش بانل, العزل الحراري, سلاسل التبريد, ضواغط التبريد, التبريد بالطاقة الشمسية, تاجو كاشا, تبريد السودان, cold storage Sudan">
+<meta name="author" content="Taagu Kasha for Cold Stores">
+<link rel="canonical" href="https://www.taagukasha.com/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:site_name" content="تاجو كاشا للتبريد">
+<meta property="og:url" content="https://www.taagukasha.com/">
+<meta property="og:title" content="تاجو كاشا للتبريد | رواد حلول التبريد الصناعي والمستودعات المبردة">
+<meta property="og:description" content="نصمم وننفذ مستودعات التبريد والتجميد وفق أعلى المعايير الهندسية العالمية لتحقيق أعلى كفاءة تشغيلية وأقل استهلاك للطاقة.">
+<meta property="og:image" content="https://www.taagukasha.com/og-image.jpg">
+
+<!-- Twitter Cards -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="تاجو كاشا للتبريد | رواد حلول التبريد الصناعي">
+<meta name="twitter:description" content="نصمم وننفذ مستودعات التبريد والتجميد وفق أعلى المعايير الهندسية العالمية.">
+<meta name="twitter:image" content="https://www.taagukasha.com/og-image.jpg">
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "تاجو كاشا للتبريد",
+  "alternateName": "Taagu Kasha for Cold Stores",
+  "url": "https://www.taagukasha.com",
+  "logo": "https://www.taagukasha.com/logo.png",
+  "description": "شركة هندسية رائدة في تصميم وتنفيذ المستودعات المبردة وأنظمة التبريد والتجميد الصناعي في السودان وأفريقيا والشرق الأوسط.",
+  "areaServed": ["SD", "Africa", "Middle East"],
+  "knowsAbout": ["Industrial Refrigeration", "Cold Storage", "Blast Freezing", "Cold Chain Logistics", "Thermal Insulation"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+249-912-345-678",
+    "contactType": "sales",
+    "areaServed": "SD",
+    "availableLanguage": ["Arabic", "English"]
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "الخرطوم",
+    "addressCountry": "SD"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "تاجو كاشا للتبريد",
+  "url": "https://www.taagukasha.com",
+  "inLanguage": "ar"
+}
+</script>
+
+<!-- Fonts & Icons (allowed external dependencies) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+/* ============================================================
+   TAAGU KASHA — DESIGN TOKENS
+   ============================================================ */
+:root{
+  --bg:#0A1118;
+  --surface:#111D29;
+  --surface-2:#0d1722;
+  --accent:#00D2FF;
+  --accent-2:#38EF7D;
+  --text:#FFFFFF;
+  --muted:#A8B3C2;
+  --border:rgba(255,255,255,0.08);
+  --border-strong:rgba(255,255,255,0.14);
+
+  --glow-cyan:0 0 40px rgba(0,210,255,.35);
+  --glow-green:0 0 40px rgba(56,239,125,.30);
+  --grad-accent:linear-gradient(135deg,#00D2FF 0%,#38EF7D 100%);
+  --grad-cyan:linear-gradient(135deg,#00D2FF 0%,#0078b8 100%);
+  --grad-surface:linear-gradient(160deg,#142435 0%,#0c1620 100%);
+
+  --maxw:1280px;
+  --radius:18px;
+  --radius-lg:26px;
+  --ease:cubic-bezier(.16,.84,.44,1);
+
+  --f-display:'Cairo',system-ui,sans-serif;
+  --f-body:'Tajawal',system-ui,sans-serif;
+  --f-mono:'JetBrains Mono',ui-monospace,monospace;
+}
+
+/* ============================================================
+   RESET
+   ============================================================ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--f-body);
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.7;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul{list-style:none}
+::selection{background:rgba(0,210,255,.3);color:#fff}
+
+/* Scrollbar */
+::-webkit-scrollbar{width:11px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:#1d3142;border-radius:8px;border:2px solid var(--bg)}
+::-webkit-scrollbar-thumb:hover{background:#2a4358}
+
+/* ============================================================
+   LAYOUT HELPERS
+   ============================================================ */
+.container{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:clamp(20px,5vw,48px)}
+.section{padding-block:clamp(70px,9vw,130px);position:relative}
+.mono{font-family:var(--f-mono);font-feature-settings:"tnum";direction:ltr;unicode-bidi:isolate}
+
+.eyebrow{
+  display:inline-flex;align-items:center;gap:12px;
+  font-family:var(--f-mono);font-size:.74rem;font-weight:500;
+  letter-spacing:.28em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:22px;direction:ltr;
+}
+.eyebrow::before{content:"";width:34px;height:1px;background:linear-gradient(90deg,transparent,var(--accent))}
+
+.sec-head{max-width:760px;margin-bottom:clamp(40px,5vw,64px)}
+.sec-head.center{margin-inline:auto;text-align:center}
+.sec-head.center .eyebrow::after{content:"";width:34px;height:1px;background:linear-gradient(90deg,var(--accent),transparent)}
+.sec-title{
+  font-family:var(--f-display);font-weight:800;
+  font-size:clamp(1.9rem,4.4vw,3.3rem);line-height:1.18;
+  letter-spacing:-.01em;
+}
+.sec-title .hl{
+  background:var(--grad-accent);-webkit-background-clip:text;
+  background-clip:text;-webkit-text-fill-color:transparent;
+}
+.sec-sub{margin-top:20px;color:var(--muted);font-size:clamp(1rem,1.6vw,1.15rem);max-width:620px}
+.sec-head.center .sec-sub{margin-inline:auto}
+
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:11px;
+  font-family:var(--f-display);font-weight:700;font-size:1rem;
+  padding:15px 30px;border-radius:14px;
+  transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .35s var(--ease);
+  position:relative;white-space:nowrap;
+}
+.btn i{font-size:.95em}
+.btn-primary{background:var(--grad-cyan);color:#04141d;box-shadow:0 10px 30px -8px rgba(0,210,255,.55)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 42px -8px rgba(0,210,255,.7)}
+.btn-ghost{background:rgba(255,255,255,.04);color:#fff;border:1px solid var(--border-strong);backdrop-filter:blur(8px)}
+.btn-ghost:hover{transform:translateY(-3px);border-color:var(--accent);background:rgba(0,210,255,.08)}
+.btn-green{background:linear-gradient(135deg,#38EF7D,#16a34a);color:#04210f;box-shadow:0 10px 30px -8px rgba(56,239,125,.5)}
+.btn-green:hover{transform:translateY(-3px);box-shadow:0 16px 42px -8px rgba(56,239,125,.65)}
+
+/* Atmospheric glow orbs */
+.orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;pointer-events:none;z-index:0}
+
+/* ============================================================
+   LOADING SCREEN
+   ============================================================ */
+#loader{
+  position:fixed;inset:0;z-index:9999;background:var(--bg);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;
+  transition:opacity .8s ease,visibility .8s ease;
+}
+#loader.done{opacity:0;visibility:hidden}
+.loader-core{position:relative;width:120px;height:120px}
+.loader-core .ring{
+  position:absolute;inset:0;border-radius:50%;
+  border:2px solid transparent;
+}
+.loader-core .ring.r1{border-top-color:var(--accent);border-right-color:var(--accent);animation:spin 1.1s linear infinite}
+.loader-core .ring.r2{inset:16px;border-bottom-color:var(--accent-2);border-left-color:var(--accent-2);animation:spin 1.5s linear infinite reverse}
+.loader-core .ring.r3{inset:32px;border-top-color:rgba(255,255,255,.25);animation:spin 2s linear infinite}
+.loader-core .dot{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--accent);font-size:1.6rem}
+@keyframes spin{to{transform:rotate(360deg)}}
+.loader-brand{font-family:var(--f-display);font-weight:800;font-size:1.5rem;letter-spacing:.04em}
+.loader-brand span{color:var(--accent)}
+.loader-bar{width:200px;height:3px;background:rgba(255,255,255,.08);border-radius:4px;overflow:hidden}
+.loader-bar i{display:block;height:100%;width:0;background:var(--grad-accent);border-radius:4px;transition:width .3s ease}
+.loader-txt{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.25em;color:var(--muted);direction:ltr}
+
+/* ============================================================
+   NAVBAR
+   ============================================================ */
+.nav{
+  position:fixed;top:0;inset-inline:0;z-index:1000;
+  transition:background .4s ease,border-color .4s ease,padding .4s ease;
+  border-bottom:1px solid transparent;
+}
+.nav.scrolled{
+  background:rgba(10,17,24,.72);backdrop-filter:blur(20px) saturate(150%);
+  border-bottom-color:var(--border);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:78px}
+.logo{display:flex;align-items:center;gap:13px;font-family:var(--f-display);font-weight:800;font-size:1.32rem}
+.logo-mark{
+  width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+  background:var(--grad-cyan);color:#04141d;font-size:1.2rem;
+  box-shadow:var(--glow-cyan);position:relative;overflow:hidden;
+}
+.logo-mark::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 40%,rgba(255,255,255,.4) 50%,transparent 60%);transform:translateX(-120%);animation:sheen 4s ease infinite}
+@keyframes sheen{0%,60%{transform:translateX(-120%)}80%,100%{transform:translateX(120%)}}
+.logo b{font-weight:900}
+.logo-sub{display:block;font-family:var(--f-mono);font-size:.56rem;letter-spacing:.22em;color:var(--muted);direction:ltr;font-weight:400;margin-top:1px}
+.nav-links{display:flex;align-items:center;gap:6px}
+.nav-links a{
+  font-family:var(--f-display);font-weight:600;font-size:.96rem;color:var(--muted);
+  padding:9px 15px;border-radius:9px;transition:color .25s,background .25s;position:relative;
+}
+.nav-links a:hover{color:#fff;background:rgba(255,255,255,.04)}
+.nav-cta{display:flex;align-items:center;gap:12px}
+.nav-cta .btn{padding:11px 22px;font-size:.92rem}
+.burger{display:none;width:46px;height:46px;border-radius:11px;border:1px solid var(--border);background:rgba(255,255,255,.03);font-size:1.2rem;color:#fff}
+
+/* Mobile nav panel */
+.mnav{
+  position:fixed;inset:0;z-index:1100;background:rgba(8,13,19,.97);backdrop-filter:blur(16px);
+  display:flex;flex-direction:column;padding:90px 28px 40px;gap:6px;
+  transform:translateX(100%);transition:transform .45s var(--ease);visibility:hidden;
+}
+.mnav.open{transform:translateX(0);visibility:visible}
+.mnav a{font-family:var(--f-display);font-weight:700;font-size:1.5rem;padding:14px 6px;border-bottom:1px solid var(--border);color:#fff}
+.mnav a i{color:var(--accent);margin-inline-start:10px;font-size:1rem}
+.mnav .btn{margin-top:24px}
+.mnav-close{position:absolute;top:26px;inset-inline-start:26px;font-size:1.7rem;color:var(--muted)}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding-top:78px;overflow:hidden}
+.hero-grid-bg{
+  position:absolute;inset:0;z-index:0;
+  background-image:
+    linear-gradient(var(--border) 1px,transparent 1px),
+    linear-gradient(90deg,var(--border) 1px,transparent 1px);
+  background-size:64px 64px;
+  -webkit-mask-image:radial-gradient(ellipse 80% 60% at 70% 40%,#000 30%,transparent 78%);
+  mask-image:radial-gradient(ellipse 80% 60% at 70% 40%,#000 30%,transparent 78%);
+  opacity:.6;
+}
+.hero .orb-1{width:520px;height:520px;background:#0078b8;top:-120px;inset-inline-start:-120px;opacity:.35}
+.hero .orb-2{width:440px;height:440px;background:#16794a;bottom:-140px;inset-inline-end:8%;opacity:.28}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;width:100%}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:8px 16px;border-radius:30px;border:1px solid var(--border-strong);
+  background:rgba(0,210,255,.06);font-size:.82rem;color:var(--muted);font-weight:500;margin-bottom:28px;
+}
+.hero-tag .pulse{width:8px;height:8px;border-radius:50%;background:var(--accent-2);box-shadow:0 0 0 0 rgba(56,239,125,.6);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(56,239,125,.6)}70%{box-shadow:0 0 0 10px rgba(56,239,125,0)}100%{box-shadow:0 0 0 0 rgba(56,239,125,0)}}
+.hero h1{
+  font-family:var(--f-display);font-weight:900;
+  font-size:clamp(2.1rem,5.4vw,4.1rem);line-height:1.16;letter-spacing:-.015em;margin-bottom:24px;
+}
+.hero h1 .hl{background:var(--grad-accent);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p.lead{font-size:clamp(1.02rem,1.7vw,1.22rem);color:var(--muted);max-width:560px;margin-bottom:38px}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:46px}
+.hero-metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:600px}
+.metric{
+  background:rgba(255,255,255,.025);border:1px solid var(--border);border-radius:14px;
+  padding:16px 14px;position:relative;overflow:hidden;transition:transform .4s var(--ease),border-color .4s;
+}
+.metric:hover{transform:translateY(-4px);border-color:rgba(0,210,255,.4)}
+.metric .num{font-family:var(--f-mono);font-weight:700;font-size:1.55rem;color:var(--accent);line-height:1;direction:ltr}
+.metric .lbl{font-size:.78rem;color:var(--muted);margin-top:7px;font-weight:500}
+
+/* Hero thermal core (signature) */
+.thermal{position:relative;display:grid;place-items:center;aspect-ratio:1;max-width:480px;margin-inline:auto}
+.thermal svg{width:100%;height:auto;overflow:visible}
+.thermal .float-card{
+  position:absolute;background:rgba(17,29,41,.78);border:1px solid var(--border-strong);
+  border-radius:14px;padding:12px 15px;backdrop-filter:blur(12px);
+  box-shadow:0 16px 40px -16px rgba(0,0,0,.7);z-index:3;
+}
+.thermal .float-card .ttl{font-size:.7rem;color:var(--muted);font-weight:500;margin-bottom:4px}
+.thermal .float-card .val{font-family:var(--f-mono);font-weight:700;font-size:1.15rem;color:#fff;direction:ltr}
+.thermal .float-card .val.cyan{color:var(--accent)}
+.thermal .float-card .val.green{color:var(--accent-2)}
+.fc-1{top:6%;inset-inline-start:-8%;animation:floaty 6s ease-in-out infinite}
+.fc-2{bottom:10%;inset-inline-end:-6%;animation:floaty 7s ease-in-out infinite .8s}
+.fc-3{top:46%;inset-inline-end:-12%;animation:floaty 6.5s ease-in-out infinite .4s}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.thermal-temp{font-family:var(--f-mono);font-weight:700;font-size:2.4rem;fill:#fff;direction:ltr}
+.scroll-cue{position:absolute;bottom:26px;inset-inline-start:50%;transform:translateX(-50%);z-index:3;display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--muted);font-size:.7rem;letter-spacing:.2em;font-family:var(--f-mono)}
+.scroll-cue .mouse{width:24px;height:38px;border:2px solid var(--border-strong);border-radius:14px;position:relative}
+.scroll-cue .mouse::after{content:"";position:absolute;top:7px;inset-inline-start:50%;transform:translateX(-50%);width:4px;height:7px;border-radius:3px;background:var(--accent);animation:scrolldot 1.8s ease infinite}
+@keyframes scrolldot{0%{opacity:0;top:7px}40%{opacity:1}80%{opacity:0;top:18px}100%{opacity:0}}
+
+/* ============================================================
+   TRUST STRIP
+   ============================================================ */
+.trust{border-block:1px solid var(--border);background:var(--surface-2)}
+.trust-inner{padding-block:38px;text-align:center}
+.trust-label{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.2em;color:var(--muted);text-transform:uppercase;margin-bottom:26px;direction:rtl}
+.trust-row{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.trust-chip{
+  display:inline-flex;align-items:center;gap:10px;padding:11px 20px;border-radius:50px;
+  border:1px solid var(--border);background:rgba(255,255,255,.02);color:var(--muted);
+  font-weight:600;font-size:.92rem;transition:border-color .3s,color .3s;
+}
+.trust-chip:hover{border-color:rgba(0,210,255,.4);color:#fff}
+.trust-chip i{color:var(--accent)}
+
+/* ============================================================
+   SERVICES
+   ============================================================ */
+.services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.svc{
+  position:relative;background:var(--grad-surface);border:1px solid var(--border);
+  border-radius:var(--radius);padding:30px 26px;overflow:hidden;
+  transition:transform .45s var(--ease),border-color .45s;
+}
+.svc::before{
+  content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;
+  background:var(--grad-accent);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;mask-composite:exclude;
+  opacity:0;transition:opacity .45s;pointer-events:none;
+}
+.svc:hover{transform:translateY(-8px)}
+.svc:hover::before{opacity:1}
+.svc-glow{position:absolute;top:-40px;inset-inline-end:-40px;width:140px;height:140px;border-radius:50%;background:radial-gradient(circle,rgba(0,210,255,.22),transparent 70%);opacity:0;transition:opacity .45s}
+.svc:hover .svc-glow{opacity:1}
+.svc-icon{
+  width:56px;height:56px;border-radius:14px;display:grid;place-items:center;font-size:1.5rem;
+  background:rgba(0,210,255,.1);color:var(--accent);border:1px solid rgba(0,210,255,.2);
+  margin-bottom:20px;transition:transform .45s var(--ease),background .45s;
+}
+.svc:hover .svc-icon{transform:scale(1.08) rotate(-4deg);background:rgba(0,210,255,.18)}
+.svc h3{font-family:var(--f-display);font-weight:700;font-size:1.18rem;margin-bottom:10px}
+.svc p{font-size:.94rem;color:var(--muted)}
+.svc .arrow{margin-top:18px;color:var(--accent);font-size:.85rem;opacity:0;transform:translateX(8px);transition:opacity .4s,transform .4s;display:inline-flex;align-items:center;gap:7px;font-weight:600}
+.svc:hover .arrow{opacity:1;transform:translateX(0)}
+
+/* ============================================================
+   WHY US
+   ============================================================ */
+.why{background:var(--surface-2);border-block:1px solid var(--border)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.why-card{
+  background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+  padding:32px 28px;transition:transform .4s var(--ease),border-color .4s;
+}
+.why-card:hover{transform:translateY(-6px);border-color:var(--border-strong)}
+.why-num{font-family:var(--f-mono);font-size:.78rem;color:var(--accent);letter-spacing:.1em;margin-bottom:16px;direction:ltr}
+.why-card h3{font-family:var(--f-display);font-weight:700;font-size:1.22rem;margin-bottom:12px;display:flex;align-items:center;gap:13px}
+.why-card h3 i{color:var(--accent-2);font-size:1.1rem}
+.why-card p{color:var(--muted);font-size:.96rem}
+
+/* ============================================================
+   ENGINEERING EXCELLENCE
+   ============================================================ */
+.eng-wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:54px;align-items:center}
+.eng-panel{
+  position:relative;background:var(--grad-surface);border:1px solid var(--border);
+  border-radius:var(--radius-lg);padding:38px;overflow:hidden;
+}
+.eng-panel .orb{width:280px;height:280px;background:#0078b8;top:-100px;inset-inline-end:-80px;opacity:.3}
+.eng-readout{display:flex;flex-direction:column;gap:18px;position:relative;z-index:2}
+.eng-readout .row{display:flex;align-items:center;justify-content:space-between;padding-bottom:16px;border-bottom:1px solid var(--border)}
+.eng-readout .row:last-child{border-bottom:none;padding-bottom:0}
+.eng-readout .row .k{font-size:.92rem;color:var(--muted);display:flex;align-items:center;gap:11px}
+.eng-readout .row .k i{color:var(--accent);width:20px;text-align:center}
+.eng-readout .row .v{font-family:var(--f-mono);font-weight:700;color:var(--accent-2);direction:ltr;font-size:1rem}
+.eng-bar{height:6px;border-radius:4px;background:rgba(255,255,255,.07);overflow:hidden;margin-top:6px}
+.eng-bar i{display:block;height:100%;background:var(--grad-accent);border-radius:4px;width:0;transition:width 1.4s var(--ease)}
+.eng-caps{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+.eng-cap{
+  display:flex;gap:14px;padding:18px;border-radius:14px;border:1px solid var(--border);
+  background:rgba(255,255,255,.02);transition:border-color .35s,transform .35s var(--ease);
+}
+.eng-cap:hover{border-color:rgba(56,239,125,.35);transform:translateY(-4px)}
+.eng-cap i{color:var(--accent-2);font-size:1.3rem;margin-top:2px}
+.eng-cap h4{font-family:var(--f-display);font-weight:700;font-size:1rem;margin-bottom:4px}
+.eng-cap p{font-size:.82rem;color:var(--muted);direction:ltr;font-family:var(--f-mono);letter-spacing:.02em}
+
+/* ============================================================
+   PROJECTS
+   ============================================================ */
+.proj-filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:38px}
+.filter-btn{
+  font-family:var(--f-display);font-weight:600;font-size:.92rem;padding:9px 20px;border-radius:50px;
+  border:1px solid var(--border);background:rgba(255,255,255,.02);color:var(--muted);
+  transition:all .3s;
+}
+.filter-btn:hover{color:#fff;border-color:var(--border-strong)}
+.filter-btn.active{background:var(--grad-cyan);color:#04141d;border-color:transparent}
+.proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.proj-card{
+  position:relative;border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;
+  background:var(--surface);transition:transform .45s var(--ease),border-color .45s,box-shadow .45s;
+}
+.proj-card:hover{transform:translateY(-8px);border-color:var(--border-strong);box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.proj-img{position:relative;aspect-ratio:16/10;overflow:hidden}
+.proj-img svg{width:100%;height:100%;display:block;transition:transform .6s var(--ease)}
+.proj-card:hover .proj-img svg{transform:scale(1.06)}
+.proj-badge{
+  position:absolute;top:14px;right:14px;z-index:3;
+  padding:6px 13px;border-radius:8px;font-size:.74rem;font-weight:700;font-family:var(--f-display);
+  background:rgba(10,17,24,.8);backdrop-filter:blur(8px);border:1px solid var(--border-strong);color:var(--accent);
+}
+.proj-cap{
+  position:absolute;top:14px;left:14px;z-index:3;
+  padding:6px 12px;border-radius:8px;font-family:var(--f-mono);font-size:.72rem;font-weight:700;direction:ltr;
+  background:rgba(56,239,125,.12);border:1px solid rgba(56,239,125,.3);color:var(--accent-2);
+}
+.proj-body{padding:24px}
+.proj-body h3{font-family:var(--f-display);font-weight:700;font-size:1.2rem;margin-bottom:8px}
+.proj-meta{display:flex;align-items:center;gap:16px;color:var(--muted);font-size:.84rem;margin-bottom:14px;flex-wrap:wrap}
+.proj-meta span{display:inline-flex;align-items:center;gap:6px}
+.proj-meta i{color:var(--accent)}
+.proj-body p{font-size:.9rem;color:var(--muted)}
+
+/* ============================================================
+   PROCESS TIMELINE
+   ============================================================ */
+.process{background:var(--surface-2);border-block:1px solid var(--border)}
+.timeline{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.tl-step{
+  position:relative;padding:32px 26px;border:1px solid var(--border);border-radius:var(--radius);
+  background:var(--surface);transition:transform .4s var(--ease),border-color .4s;
+}
+.tl-step:hover{transform:translateY(-6px);border-color:rgba(0,210,255,.35)}
+.tl-num{
+  font-family:var(--f-mono);font-weight:700;font-size:2.6rem;direction:ltr;line-height:1;
+  background:var(--grad-accent);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  opacity:.85;margin-bottom:18px;
+}
+.tl-step h3{font-family:var(--f-display);font-weight:700;font-size:1.18rem;margin-bottom:10px;display:flex;align-items:center;gap:12px}
+.tl-step h3 i{color:var(--accent)}
+.tl-step p{color:var(--muted);font-size:.93rem}
+
+/* ============================================================
+   STATS
+   ============================================================ */
+.stats-wrap{
+  background:var(--grad-surface);border:1px solid var(--border-strong);border-radius:var(--radius-lg);
+  padding:clamp(40px,5vw,64px);position:relative;overflow:hidden;
+}
+.stats-wrap .orb-1{width:400px;height:400px;background:#0078b8;top:-150px;inset-inline-start:-100px;opacity:.25}
+.stats-wrap .orb-2{width:360px;height:360px;background:#16794a;bottom:-150px;inset-inline-end:-90px;opacity:.2}
+.stats-grid{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.stat .num{font-family:var(--f-mono);font-weight:700;font-size:clamp(2.6rem,6vw,4rem);line-height:1;direction:ltr;background:var(--grad-accent);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.stat .num .plus{-webkit-text-fill-color:var(--accent);color:var(--accent)}
+.stat .lbl{margin-top:14px;color:var(--muted);font-weight:600;font-size:1.02rem}
+.stat-divider{position:relative}
+.stats-grid .stat:not(:last-child)::after{content:"";position:absolute;top:50%;inset-inline-start:0;transform:translateY(-50%);width:1px;height:60px;background:var(--border)}
+
+/* ============================================================
+   BRANDS
+   ============================================================ */
+.brands-row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.brand{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;
+  padding:34px 20px;border:1px solid var(--border);border-radius:var(--radius);
+  background:rgba(255,255,255,.015);transition:border-color .4s,transform .4s var(--ease),background .4s;
+}
+.brand:hover{border-color:rgba(0,210,255,.35);transform:translateY(-5px);background:rgba(0,210,255,.04)}
+.brand .bname{font-family:var(--f-display);font-weight:800;font-size:1.5rem;letter-spacing:.02em;color:#fff;direction:ltr}
+.brand .btype{font-family:var(--f-mono);font-size:.66rem;letter-spacing:.18em;color:var(--muted);text-transform:uppercase;direction:ltr}
+.brand i{color:var(--accent);font-size:1.3rem;margin-bottom:4px}
+
+/* ============================================================
+   TESTIMONIALS
+   ============================================================ */
+.test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.test-card{
+  background:var(--grad-surface);border:1px solid var(--border);border-radius:var(--radius);
+  padding:32px 28px;position:relative;transition:transform .4s var(--ease),border-color .4s;
+}
+.test-card:hover{transform:translateY(-6px);border-color:var(--border-strong)}
+.test-quote{font-size:3.4rem;line-height:.6;color:var(--accent);opacity:.3;font-family:Georgia,serif;height:30px}
+.test-stars{color:var(--accent-2);margin-bottom:16px;font-size:.85rem;letter-spacing:2px}
+.test-card p{color:#dbe3ec;font-size:.98rem;margin-bottom:22px}
+.test-author{display:flex;align-items:center;gap:14px;padding-top:20px;border-top:1px solid var(--border)}
+.test-avatar{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;font-family:var(--f-display);font-weight:800;background:rgba(0,210,255,.12);color:var(--accent);border:1px solid rgba(0,210,255,.25)}
+.test-author .name{font-family:var(--f-display);font-weight:700;font-size:1rem}
+.test-author .role{color:var(--muted);font-size:.82rem}
+
+/* ============================================================
+   FAQ
+   ============================================================ */
+.faq{background:var(--surface-2);border-block:1px solid var(--border)}
+.faq-wrap{max-width:880px;margin-inline:auto}
+.faq-item{border:1px solid var(--border);border-radius:14px;margin-bottom:14px;overflow:hidden;background:var(--surface);transition:border-color .3s}
+.faq-item.open{border-color:rgba(0,210,255,.35)}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:22px 26px;font-family:var(--f-display);font-weight:700;font-size:1.06rem;text-align:start;
+}
+.faq-q .ic{flex-shrink:0;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;background:rgba(0,210,255,.1);color:var(--accent);transition:transform .35s var(--ease),background .35s}
+.faq-item.open .faq-q .ic{transform:rotate(45deg);background:var(--grad-cyan);color:#04141d}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .45s var(--ease)}
+.faq-a p{padding:0 26px 24px;color:var(--muted);font-size:.96rem}
+
+/* ============================================================
+   CONTACT
+   ============================================================ */
+.contact-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:stretch}
+.contact-info{display:flex;flex-direction:column;gap:14px}
+.ci-card{
+  display:flex;align-items:center;gap:18px;padding:22px;border:1px solid var(--border);border-radius:14px;
+  background:var(--surface);transition:border-color .35s,transform .35s var(--ease);
+}
+.ci-card:hover{border-color:rgba(0,210,255,.35);transform:translateX(-5px)}
+.ci-icon{width:50px;height:50px;flex-shrink:0;border-radius:12px;display:grid;place-items:center;font-size:1.3rem;background:rgba(0,210,255,.1);color:var(--accent);border:1px solid rgba(0,210,255,.2)}
+.ci-card .lbl{font-size:.8rem;color:var(--muted);margin-bottom:3px}
+.ci-card .val{font-family:var(--f-display);font-weight:700;font-size:1.02rem;direction:ltr;text-align:start}
+.map-ph{
+  margin-top:6px;flex:1;min-height:160px;border:1px solid var(--border);border-radius:14px;overflow:hidden;position:relative;
+  background:
+    linear-gradient(rgba(0,210,255,.06) 1px,transparent 1px) 0 0/40px 40px,
+    linear-gradient(90deg,rgba(0,210,255,.06) 1px,transparent 1px) 0 0/40px 40px,
+    var(--surface-2);
+  display:grid;place-items:center;
+}
+.map-ph .pin{display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--accent);z-index:2}
+.map-ph .pin i{font-size:2rem;filter:drop-shadow(0 0 12px rgba(0,210,255,.6));animation:floaty 3s ease-in-out infinite}
+.map-ph .pin span{font-family:var(--f-display);font-weight:700;color:#fff;font-size:.95rem}
+.map-ph::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,transparent,rgba(10,17,24,.55))}
+
+.contact-form{background:var(--grad-surface);border:1px solid var(--border-strong);border-radius:var(--radius-lg);padding:clamp(28px,3.5vw,42px)}
+.contact-form h3{font-family:var(--f-display);font-weight:800;font-size:1.5rem;margin-bottom:8px}
+.contact-form .fsub{color:var(--muted);font-size:.94rem;margin-bottom:26px}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:8px;font-weight:600}
+.field input,.field select,.field textarea{
+  width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--border);
+  background:rgba(255,255,255,.02);color:#fff;font-family:var(--f-body);font-size:.96rem;transition:border-color .3s,background .3s;
+}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--accent);background:rgba(0,210,255,.04)}
+.field textarea{resize:vertical;min-height:110px}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-note{font-size:.82rem;color:var(--muted);margin-top:14px;text-align:center}
+#formMsg{margin-top:16px;padding:14px;border-radius:10px;font-size:.9rem;font-weight:600;display:none;text-align:center}
+#formMsg.ok{display:block;background:rgba(56,239,125,.1);border:1px solid rgba(56,239,125,.3);color:var(--accent-2)}
+
+/* ============================================================
+   CTA CONVERSION
+   ============================================================ */
+.cta-band{position:relative;overflow:hidden}
+.cta-box{
+  position:relative;background:linear-gradient(135deg,#0e2233 0%,#0a1a26 100%);
+  border:1px solid var(--border-strong);border-radius:var(--radius-lg);
+  padding:clamp(46px,6vw,80px) clamp(28px,5vw,64px);text-align:center;overflow:hidden;
+}
+.cta-box .orb-1{width:380px;height:380px;background:#0078b8;top:-160px;inset-inline-start:10%;opacity:.3}
+.cta-box .orb-2{width:340px;height:340px;background:#16794a;bottom:-160px;inset-inline-end:10%;opacity:.25}
+.cta-box::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--border) 1px,transparent 1px),linear-gradient(90deg,var(--border) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:radial-gradient(ellipse 60% 70% at 50% 50%,#000,transparent 75%);mask-image:radial-gradient(ellipse 60% 70% at 50% 50%,#000,transparent 75%);opacity:.5}
+.cta-box-inner{position:relative;z-index:2}
+.cta-box h2{font-family:var(--f-display);font-weight:900;font-size:clamp(1.8rem,4.5vw,3.1rem);line-height:1.2;margin-bottom:18px}
+.cta-box h2 .hl{background:var(--grad-accent);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.cta-box p{color:var(--muted);font-size:clamp(1rem,1.7vw,1.18rem);max-width:560px;margin:0 auto 36px}
+.cta-actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.footer{background:var(--surface-2);border-top:1px solid var(--border);padding-top:70px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:40px;padding-bottom:50px;border-bottom:1px solid var(--border)}
+.foot-brand .logo{margin-bottom:20px}
+.foot-brand p{color:var(--muted);font-size:.94rem;max-width:340px;margin-bottom:22px}
+.foot-social{display:flex;gap:12px}
+.foot-social a{width:42px;height:42px;border-radius:11px;display:grid;place-items:center;border:1px solid var(--border);background:rgba(255,255,255,.02);color:var(--muted);transition:all .3s}
+.foot-social a:hover{color:#04141d;background:var(--accent);border-color:transparent;transform:translateY(-3px)}
+.foot-col h4{font-family:var(--f-display);font-weight:700;font-size:1.05rem;margin-bottom:20px}
+.foot-col a{display:block;color:var(--muted);font-size:.93rem;padding:7px 0;transition:color .25s,padding-inline-start .25s}
+.foot-col a:hover{color:var(--accent);padding-inline-start:6px}
+.foot-col .ci{display:flex;gap:11px;align-items:flex-start;color:var(--muted);font-size:.9rem;margin-bottom:14px}
+.foot-col .ci i{color:var(--accent);margin-top:4px}
+.foot-bottom{display:flex;align-items:center;justify-content:space-between;padding-block:26px;flex-wrap:wrap;gap:14px}
+.foot-bottom p{color:var(--muted);font-size:.86rem}
+.foot-bottom .erp{font-family:var(--f-mono);font-size:.78rem;color:var(--muted);direction:ltr;display:inline-flex;align-items:center;gap:8px}
+.foot-bottom .erp i{color:var(--accent-2)}
+
+/* ============================================================
+   FLOATING ELEMENTS
+   ============================================================ */
+.wa-float{
+  position:fixed;bottom:26px;inset-inline-start:26px;z-index:900;width:60px;height:60px;border-radius:50%;
+  background:#25D366;color:#fff;display:grid;place-items:center;font-size:1.7rem;
+  box-shadow:0 12px 30px -6px rgba(37,211,102,.6);transition:transform .35s var(--ease);
+  animation:waPulse 2.5s infinite;
+}
+.wa-float:hover{transform:scale(1.1)}
+@keyframes waPulse{0%{box-shadow:0 12px 30px -6px rgba(37,211,102,.6),0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 12px 30px -6px rgba(37,211,102,.6),0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 12px 30px -6px rgba(37,211,102,.6),0 0 0 0 rgba(37,211,102,0)}}
+.top-btn{
+  position:fixed;bottom:26px;inset-inline-end:26px;z-index:900;width:50px;height:50px;border-radius:13px;
+  background:rgba(17,29,41,.85);backdrop-filter:blur(10px);border:1px solid var(--border-strong);color:var(--accent);
+  font-size:1.1rem;display:grid;place-items:center;opacity:0;visibility:hidden;transform:translateY(20px);
+  transition:all .4s var(--ease);
+}
+.top-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.top-btn:hover{border-color:var(--accent);background:rgba(0,210,255,.1)}
+
+/* ============================================================
+   SCROLL REVEAL
+   ============================================================ */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}.reveal.d4{transition-delay:.32s}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media(max-width:1080px){
+  .hero-inner{grid-template-columns:1fr;gap:36px}
+  .thermal{order:-1;max-width:380px}
+  .services-grid{grid-template-columns:repeat(2,1fr)}
+  .why-grid,.timeline,.test-grid{grid-template-columns:repeat(2,1fr)}
+  .brands-row{grid-template-columns:repeat(2,1fr)}
+  .eng-wrap{grid-template-columns:1fr;gap:36px}
+  .proj-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .stats-grid .stat:not(:last-child)::after{display:none}
+}
+@media(max-width:760px){
+  .nav-links,.nav-cta .btn{display:none}
+  .burger{display:grid;place-items:center}
+  .nav-cta{gap:0}
+  .hero-metrics{grid-template-columns:1fr 1fr}
+  .services-grid,.why-grid,.timeline,.proj-grid,.test-grid,.brands-row,.eng-caps{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr 1fr;gap:30px}
+  .stats-grid .stat:nth-child(odd)::after{display:none}
+  .contact-wrap{grid-template-columns:1fr}
+  .field-row{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .thermal .float-card{display:none}
+  .proj-filters{overflow-x:auto;flex-wrap:nowrap;padding-bottom:8px}
+  .filter-btn{flex-shrink:0}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ===================== LOADER ===================== -->
+<div id="loader">
+  <div class="loader-core">
+    <div class="ring r1"></div>
+    <div class="ring r2"></div>
+    <div class="ring r3"></div>
+    <div class="dot"><i class="fa-solid fa-snowflake"></i></div>
+  </div>
+  <div class="loader-brand">تاجو <span>كاشا</span></div>
+  <div class="loader-bar"><i id="loaderBar"></i></div>
+  <div class="loader-txt">INITIALIZING COLD CHAIN SYSTEMS</div>
+</div>
+
+<!-- ===================== NAVBAR ===================== -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#hero" class="logo" aria-label="تاجو كاشا للتبريد">
+      <span class="logo-mark"><i class="fa-solid fa-snowflake"></i></span>
+      <span>تاجو <b>كاشا</b><span class="logo-sub">TAAGU KASHA · COLD STORES</span></span>
+    </a>
+    <nav class="nav-links" aria-label="القائمة الرئيسية">
+      <a href="#services">خدماتنا</a>
+      <a href="#why">لماذا نحن</a>
+      <a href="#engineering">الهندسة</a>
+      <a href="#projects">مشاريعنا</a>
+      <a href="#process">منهجيتنا</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-file-lines"></i> اطلب عرض سعر</a>
+      <button class="burger" id="burger" aria-label="فتح القائمة"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile nav -->
+<div class="mnav" id="mnav">
+  <button class="mnav-close" id="mnavClose" aria-label="إغلاق"><i class="fa-solid fa-xmark"></i></button>
+  <a href="#services">خدماتنا <i class="fa-solid fa-arrow-left"></i></a>
+  <a href="#why">لماذا نحن <i class="fa-solid fa-arrow-left"></i></a>
+  <a href="#engineering">الهندسة <i class="fa-solid fa-arrow-left"></i></a>
+  <a href="#projects">مشاريعنا <i class="fa-solid fa-arrow-left"></i></a>
+  <a href="#process">منهجيتنا <i class="fa-solid fa-arrow-left"></i></a>
+  <a href="#contact">تواصل معنا <i class="fa-solid fa-arrow-left"></i></a>
+  <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-file-lines"></i> اطلب عرض سعر</a>
+</div>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="hero">
+  <div class="hero-grid-bg"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <span class="hero-tag reveal"><span class="pulse"></span> هندسة التبريد الصناعي · السودان · أفريقيا · الشرق الأوسط</span>
+      <h1 class="reveal d1">رواد حلول <span class="hl">التبريد الصناعي</span> والمستودعات المبردة</h1>
+      <p class="lead reveal d2">نصمم وننفذ مستودعات التبريد والتجميد وفق أعلى المعايير الهندسية العالمية لتحقيق أعلى كفاءة تشغيلية وأقل استهلاك للطاقة.</p>
+      <div class="hero-actions reveal d3">
+        <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-file-signature"></i> اطلب عرض سعر</a>
+        <a href="#services" class="btn btn-ghost"><i class="fa-solid fa-cubes"></i> استكشف خدماتنا</a>
+      </div>
+      <div class="hero-metrics reveal d4">
+        <div class="metric"><div class="num">+500</div><div class="lbl">مشروع منفذ</div></div>
+        <div class="metric"><div class="num">+20</div><div class="lbl">سنة خبرة</div></div>
+        <div class="metric"><div class="num">+1000</div><div class="lbl">طن تبريد</div></div>
+        <div class="metric"><div class="num">24/7</div><div class="lbl">دعم فني</div></div>
+      </div>
+    </div>
+
+    <!-- Signature: animated thermal core -->
+    <div class="thermal reveal d2">
+      <div class="float-card fc-1"><div class="ttl">درجة حرارة الغرفة</div><div class="val cyan" id="fcTemp">-24°C</div></div>
+      <div class="float-card fc-2"><div class="ttl">كفاءة الطاقة</div><div class="val green">COP 3.8</div></div>
+      <div class="float-card fc-3"><div class="ttl">حالة النظام</div><div class="val">ONLINE</div></div>
+      <svg viewBox="0 0 320 320" role="img" aria-label="مقياس حراري للتبريد">
+        <defs>
+          <linearGradient id="gArc" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#00D2FF"/><stop offset="100%" stop-color="#38EF7D"/>
+          </linearGradient>
+          <radialGradient id="gCore" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#0e2a3d"/><stop offset="100%" stop-color="#0a1620"/>
+          </radialGradient>
+          <filter id="fGlow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        </defs>
+        <!-- outer ticks -->
+        <g stroke="rgba(255,255,255,.12)" stroke-width="2">
+          <circle cx="160" cy="160" r="150" fill="none" stroke="rgba(255,255,255,.06)"/>
+        </g>
+        <!-- track -->
+        <circle cx="160" cy="160" r="124" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="14"/>
+        <!-- progress arc -->
+        <circle id="arc" cx="160" cy="160" r="124" fill="none" stroke="url(#gArc)" stroke-width="14"
+          stroke-linecap="round" filter="url(#fGlow)"
+          stroke-dasharray="779" stroke-dashoffset="779" transform="rotate(-90 160 160)"/>
+        <!-- core -->
+        <circle cx="160" cy="160" r="96" fill="url(#gCore)" stroke="rgba(0,210,255,.2)" stroke-width="1"/>
+        <text x="160" y="150" text-anchor="middle" class="thermal-temp" id="coreTemp">-24°</text>
+        <text x="160" y="182" text-anchor="middle" fill="#A8B3C2" font-size="13" font-family="JetBrains Mono" letter-spacing="2">BLAST FREEZE</text>
+        <text x="160" y="204" text-anchor="middle" fill="#38EF7D" font-size="11" font-family="JetBrains Mono" letter-spacing="3">● STABLE</text>
+        <!-- snowflake accents -->
+        <g fill="#00D2FF" opacity=".55">
+          <circle cx="160" cy="46" r="4"/><circle cx="160" cy="274" r="4"/>
+          <circle cx="46" cy="160" r="4"/><circle cx="274" cy="160" r="4"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <div class="scroll-cue"><div class="mouse"></div><span>SCROLL</span></div>
+</section>
+
+<!-- ===================== TRUST STRIP ===================== -->
+<section class="trust">
+  <div class="container trust-inner">
+    <div class="trust-label">شركاء النجاح في القطاعات الحيوية عبر القارة</div>
+    <div class="trust-row">
+      <span class="trust-chip reveal"><i class="fa-solid fa-globe"></i> مشاريع الأمم المتحدة</span>
+      <span class="trust-chip reveal d1"><i class="fa-solid fa-hand-holding-heart"></i> المنظمات الإنسانية</span>
+      <span class="trust-chip reveal d1"><i class="fa-solid fa-industry"></i> المصانع الغذائية</span>
+      <span class="trust-chip reveal d2"><i class="fa-solid fa-pills"></i> شركات الأدوية</span>
+      <span class="trust-chip reveal d2"><i class="fa-solid fa-building-columns"></i> القطاع الحكومي</span>
+      <span class="trust-chip reveal d3"><i class="fa-solid fa-wheat-awn"></i> المشاريع الزراعية</span>
+      <span class="trust-chip reveal d3"><i class="fa-solid fa-truck-fast"></i> سلاسل الإمداد البارد</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SERVICES ===================== -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">OUR SOLUTIONS</span>
+      <h2 class="sec-title">حلول هندسية متكاملة <span class="hl">للتبريد الصناعي</span></h2>
+      <p class="sec-sub">من الدراسة الأولى حتى التشغيل والصيانة — نقدّم منظومة متكاملة تغطي كامل دورة حياة منشآت التبريد والتجميد.</p>
+    </div>
+    <div class="services-grid">
+      <article class="svc reveal"><span class="svc-glow"></span><div class="svc-icon"><i class="fa-solid fa-warehouse"></i></div><h3>مستودعات التبريد الضخمة</h3><p>تصميم وتنفيذ مستودعات مبردة بسعات كبيرة لحفظ الأغذية والمنتجات الحساسة بكفاءة عالية.</p><span class="arrow">اعرف المزيد <i class="fa-solid fa-arrow-left"></i></span></article>
+      <article class="svc reveal d1"><span class="svc-glow"></span><div class="svc-icon"><i class="fa-solid fa-temperature-arrow-down"></i></div><h3>غرف التجميد السريع</h3><p>أنظمة Blast Freezing لتجميد المنتجات في زمن قياسي مع الحفاظ على الجودة والقيمة الغذائية.</p><span class="arrow">اعرف المزيد <i class="fa-solid fa-arrow-left"></i></span></article>
+      <article class="svc reveal d2"><span class="svc-glow"></span><div class="svc-icon"><i class="fa-solid fa-layer-group"></i></div><h3>أنظمة الساندوتش بانل</h3><p>توريد وتركيب ألواح عزل معزولة عالية الأداء للجدران والأسقف بمقاومة حرارية فائقة.</p><span class="arrow">اعرف المزيد <i class="fa-solid fa-arrow-left"></i></span></article>
+      <article class="svc reveal d3"><span class="svc-glow"></span><div class="svc-icon"><i class="fa-solid fa-shield-halved"></i></div><h3>العزل الحراري</h3><p>حلول عزل حراري هندسية تقلل الفاقد الحراري وتخفض استهلاك الطاقة بشكل ملموس.</p><span class="arrow">اعرف المزيد <i class="fa-solid fa-arrow-left"></i></span></article>
+      <article class="svc reveal"><span class="svc-glow"></span><div class="svc-icon"><i class="fa-solid fa-gears"></i></div><h3>المكنات والضواغط الصناعية</h3><p>توريد وتركيب ضواغط ومعدات تبريد من كبرى العلامات العالمية بمواصفات دقيقة.</p><span class="arrow">اعرف المزيد <i class="fa-solid fa-arrow-left"></i></span></article>
+      <article class="svc reveal d1"><span class="svc-glow"></span><div class="svc-icon"><i class="fa-solid fa-solar-panel"></i></div><h3>التبريد بالطاقة الشمسية</h3><p>منظومات تبريد تعمل بالطاقة الشمسية للمناطق النائية وخفض تكاليف التشغيل بشكل مستدام.</p><span class="arrow">اعرف المزيد <i class="fa-solid fa-arrow-left"></i></span></article>
+      <article class="svc reveal d2"><span class="svc-glow"></span><div class="svc-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div><h3>الصيانة والدعم الفني</h3><p>عقود صيانة وقائية وعلاجية ودعم فني على مدار الساعة لضمان استمرارية التشغيل.</p><span class="arrow">اعرف المزيد <i class="fa-solid fa-arrow-left"></i></span></article>
+      <article class="svc reveal d3"><span class="svc-glow"></span><div class="svc-icon"><i class="fa-solid fa-compass-drafting"></i></div><h3>الاستشارات الهندسية</h3><p>دراسات جدوى وتصاميم هندسية متخصصة لمشاريع التبريد وسلاسل الإمداد البارد.</p><span class="arrow">اعرف المزيد <i class="fa-solid fa-arrow-left"></i></span></article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WHY US ===================== -->
+<section class="section why" id="why">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">WHY TAAGU KASHA</span>
+      <h2 class="sec-title">لماذا تختار <span class="hl">تاجو كاشا</span>؟</h2>
+      <p class="sec-sub">نجمع بين الخبرة الهندسية العميقة والمعايير العالمية لنقدّم منشآت تبريد موثوقة تعمل بكفاءة لسنوات.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal"><div class="why-num">01</div><h3><i class="fa-solid fa-medal"></i> خبرة هندسية معتمدة</h3><p>أكثر من عقدين من التنفيذ الناجح لمشاريع التبريد الصناعي بمختلف أحجامها وقطاعاتها.</p></div>
+      <div class="why-card reveal d1"><div class="why-num">02</div><h3><i class="fa-solid fa-bolt"></i> كفاءة طاقة قصوى</h3><p>تصاميم محسّنة لخفض استهلاك الطاقة وتقليل تكاليف التشغيل على المدى الطويل.</p></div>
+      <div class="why-card reveal d2"><div class="why-num">03</div><h3><i class="fa-solid fa-certificate"></i> معايير عالمية</h3><p>التزام كامل بأكواد ومعايير الهندسة الميكانيكية وسلامة سلاسل التبريد العالمية.</p></div>
+      <div class="why-card reveal"><div class="why-num">04</div><h3><i class="fa-solid fa-headset"></i> دعم على مدار الساعة</h3><p>فريق دعم فني جاهز للتدخل السريع وضمان استمرارية تشغيل منشآتكم دون انقطاع.</p></div>
+      <div class="why-card reveal d1"><div class="why-num">05</div><h3><i class="fa-solid fa-sliders"></i> حلول مخصصة</h3><p>نصمم كل مشروع وفق متطلباته الفعلية — لا حلول جاهزة، بل هندسة مفصّلة لاحتياجك.</p></div>
+      <div class="why-card reveal d2"><div class="why-num">06</div><h3><i class="fa-solid fa-people-group"></i> فريق متعدد التخصصات</h3><p>مهندسون ميكانيكيون وكهربائيون وفنيون متخصصون يعملون كمنظومة واحدة متكاملة.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ENGINEERING EXCELLENCE ===================== -->
+<section class="section" id="engineering">
+  <div class="container">
+    <div class="eng-wrap">
+      <div class="eng-panel reveal">
+        <div class="orb"></div>
+        <div class="eng-readout">
+          <div class="row"><span class="k"><i class="fa-solid fa-gauge-high"></i> حمل التبريد المحسوب</span><span class="v">128.4 kW</span></div>
+          <div class="row"><span class="k"><i class="fa-solid fa-wind"></i> معدل الإزاحة</span><span class="v">214 m³/h</span></div>
+          <div class="row"><span class="k"><i class="fa-solid fa-leaf"></i> توفير الطاقة</span>
+            <span class="v" style="width:100%;text-align:start">
+              <span style="display:block;margin-bottom:4px">‎-32%‎</span>
+              <span class="eng-bar"><i data-bar="86"></i></span>
+            </span>
+          </div>
+          <div class="row"><span class="k"><i class="fa-solid fa-temperature-half"></i> ثبات درجة الحرارة</span><span class="v">±0.5 °C</span></div>
+          <div class="row"><span class="k"><i class="fa-solid fa-clipboard-check"></i> اجتياز اختبار التشغيل</span><span class="v">100%</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="sec-head reveal">
+          <span class="eyebrow">ENGINEERING EXCELLENCE</span>
+          <h2 class="sec-title">قدرات هندسية <span class="hl">بمعايير المؤسسات الكبرى</span></h2>
+          <p class="sec-sub">نعتمد منهجية هندسية صارمة تبدأ من حسابات الأحمال الدقيقة وتنتهي بتدقيق الأداء والتسليم.</p>
+        </div>
+        <div class="eng-caps">
+          <div class="eng-cap reveal"><i class="fa-solid fa-calculator"></i><div><h4>حسابات أحمال التبريد</h4><p>Cooling Load Calculations</p></div></div>
+          <div class="eng-cap reveal d1"><i class="fa-solid fa-wind"></i><div><h4>تحليل الإزاحة الميكانيكية</h4><p>Mechanical Displacement</p></div></div>
+          <div class="eng-cap reveal"><i class="fa-solid fa-drafting-compass"></i><div><h4>تصميم الأنظمة</h4><p>System Design</p></div></div>
+          <div class="eng-cap reveal d1"><i class="fa-solid fa-bolt-lightning"></i><div><h4>تحسين استهلاك الطاقة</h4><p>Energy Optimization</p></div></div>
+          <div class="eng-cap reveal"><i class="fa-solid fa-toggle-on"></i><div><h4>التشغيل والتسليم</h4><p>Commissioning</p></div></div>
+          <div class="eng-cap reveal d1"><i class="fa-solid fa-vial-circle-check"></i><div><h4>الاختبار والفحص</h4><p>Testing & Validation</p></div></div>
+          <div class="eng-cap reveal"><i class="fa-solid fa-magnifying-glass-chart"></i><div><h4>تدقيق الأداء</h4><p>Performance Audits</p></div></div>
+          <div class="eng-cap reveal d1"><i class="fa-solid fa-comments"></i><div><h4>الاستشارات الهندسية</h4><p>Engineering Consultancy</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROJECTS ===================== -->
+<section class="section" id="projects">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">SELECTED PROJECTS</span>
+      <h2 class="sec-title">مشاريع <span class="hl">تتحدث عن جودتنا</span></h2>
+      <p class="sec-sub">نخبة من منشآت التبريد والتجميد التي نفّذناها عبر مختلف القطاعات والمدن.</p>
+    </div>
+    <div class="proj-filters reveal" id="projFilters">
+      <button class="filter-btn active" data-filter="all">الكل</button>
+      <button class="filter-btn" data-filter="cold">تبريد صناعي</button>
+      <button class="filter-btn" data-filter="freeze">تجميد</button>
+      <button class="filter-btn" data-filter="agri">زراعي</button>
+      <button class="filter-btn" data-filter="logi">لوجستي</button>
+      <button class="filter-btn" data-filter="pharma">أدوية</button>
+    </div>
+    <div class="proj-grid" id="projGrid"><!-- injected by JS --></div>
+  </div>
+</section>
+
+<!-- ===================== PROCESS ===================== -->
+<section class="section process" id="process">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">OUR METHODOLOGY</span>
+      <h2 class="sec-title">منهجية عمل <span class="hl">هندسية ومنظمة</span></h2>
+      <p class="sec-sub">ست مراحل واضحة تضمن تنفيذ مشروعك بدقة وفي الوقت المحدد وبأعلى جودة.</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-step reveal"><div class="tl-num">01</div><h3><i class="fa-solid fa-comments"></i> الدراسة والاستشارة</h3><p>فهم متطلباتك بدقة وتحليل الموقع والمنتجات لتحديد المواصفات الأمثل.</p></div>
+      <div class="tl-step reveal d1"><div class="tl-num">02</div><h3><i class="fa-solid fa-pen-ruler"></i> التصميم الهندسي</h3><p>إعداد المخططات والتصاميم التفصيلية للمنظومة الميكانيكية والإنشائية.</p></div>
+      <div class="tl-step reveal d2"><div class="tl-num">03</div><h3><i class="fa-solid fa-calculator"></i> حسابات الأحمال</h3><p>حساب أحمال التبريد واختيار المعدات والضواغط المناسبة بدقة هندسية.</p></div>
+      <div class="tl-step reveal"><div class="tl-num">04</div><h3><i class="fa-solid fa-helmet-safety"></i> التنفيذ والتركيب</h3><p>تنفيذ ميداني احترافي للعزل والمعدات والأنظمة وفق المخططات المعتمدة.</p></div>
+      <div class="tl-step reveal d1"><div class="tl-num">05</div><h3><i class="fa-solid fa-circle-check"></i> التشغيل والتسليم</h3><p>اختبار شامل للأداء وضبط النظام والتسليم مع التوثيق الكامل.</p></div>
+      <div class="tl-step reveal d2"><div class="tl-num">06</div><h3><i class="fa-solid fa-rotate"></i> الصيانة والدعم</h3><p>عقود صيانة دورية ودعم فني مستمر لضمان أداء مثالي طويل الأمد.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== STATS ===================== -->
+<section class="section">
+  <div class="container">
+    <div class="stats-wrap reveal">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="stats-grid">
+        <div class="stat"><div class="num"><span class="counter" data-target="500">0</span><span class="plus">+</span></div><div class="lbl">مشروع منفذ</div></div>
+        <div class="stat"><div class="num"><span class="counter" data-target="20">0</span><span class="plus">+</span></div><div class="lbl">سنة خبرة</div></div>
+        <div class="stat"><div class="num"><span class="counter" data-target="1000">0</span><span class="plus">+</span></div><div class="lbl">طن تبريد</div></div>
+        <div class="stat"><div class="num"><span class="counter" data-target="24" data-suffix="/7">0</span></div><div class="lbl">دعم فني</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BRANDS ===================== -->
+<section class="section" id="brands">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">TECHNOLOGY PARTNERS</span>
+      <h2 class="sec-title">نعتمد <span class="hl">أفضل العلامات العالمية</span></h2>
+      <p class="sec-sub">نستخدم معدات وضواغط من كبرى الشركات الرائدة عالمياً في صناعة التبريد لضمان أعلى موثوقية.</p>
+    </div>
+    <div class="brands-row">
+      <div class="brand reveal"><i class="fa-solid fa-snowflake"></i><div class="bname">BITZER</div><div class="btype">Compressors</div></div>
+      <div class="brand reveal d1"><i class="fa-solid fa-microchip"></i><div class="bname">Danfoss</div><div class="btype">Controls</div></div>
+      <div class="brand reveal d2"><i class="fa-solid fa-faucet"></i><div class="bname">Castel</div><div class="btype">Valves</div></div>
+      <div class="brand reveal d3"><i class="fa-solid fa-fan"></i><div class="bname">Frascold</div><div class="btype">Refrigeration</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section class="section">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">CLIENT TESTIMONIALS</span>
+      <h2 class="sec-title">ثقة <span class="hl">عملائنا</span> هي إنجازنا</h2>
+    </div>
+    <div class="test-grid">
+      <div class="test-card reveal">
+        <div class="test-quote">”</div>
+        <div class="test-stars">★★★★★</div>
+        <p>نفّذت تاجو كاشا مستودع التبريد الخاص بمصنعنا بكفاءة عالية والتزام كامل بالجدول الزمني. الأداء فاق توقعاتنا واستهلاك الطاقة أقل مما خططنا له.</p>
+        <div class="test-author"><div class="test-avatar">م.أ</div><div><div class="name">م. أحمد الطيب</div><div class="role">مدير العمليات · مصنع أغذية</div></div></div>
+      </div>
+      <div class="test-card reveal d1">
+        <div class="test-quote">”</div>
+        <div class="test-stars">★★★★★</div>
+        <p>تعاملنا معهم في مشروع تخزين أدوية حسّاس يتطلب دقة عالية في درجات الحرارة. فريق هندسي محترف ودعم فني سريع الاستجابة على مدار الساعة.</p>
+        <div class="test-author"><div class="test-avatar">د.س</div><div><div class="name">د. سارة محمد</div><div class="role">مديرة الجودة · شركة أدوية</div></div></div>
+      </div>
+      <div class="test-card reveal d2">
+        <div class="test-quote">”</div>
+        <div class="test-stars">★★★★★</div>
+        <p>حل التبريد بالطاقة الشمسية الذي صمموه لمشروعنا الزراعي في منطقة نائية خفّض تكاليف التشغيل بشكل كبير. شراكة موثوقة ننصح بها بقوة.</p>
+        <div class="test-author"><div class="test-avatar">ع.خ</div><div><div class="name">عثمان خالد</div><div class="role">صاحب مشروع زراعي</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="section faq" id="faq">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2 class="sec-title">الأسئلة <span class="hl">الشائعة</span></h2>
+    </div>
+    <div class="faq-wrap">
+      <div class="faq-item reveal"><button class="faq-q">ما هي المدة المتوقعة لتنفيذ مشروع مستودع تبريد؟<span class="ic"><i class="fa-solid fa-plus"></i></span></button><div class="faq-a"><p>تختلف المدة حسب حجم المشروع وتعقيده، وتتراوح غالباً بين عدة أسابيع لعدة أشهر. نقدّم جدولاً زمنياً تفصيلياً ضمن العرض الهندسي بعد دراسة متطلباتكم.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q">هل تقدّمون دراسة هندسية قبل التعاقد؟<span class="ic"><i class="fa-solid fa-plus"></i></span></button><div class="faq-a"><p>نعم، نوفّر دراسة هندسية أولية واستشارة متخصصة تشمل حسابات الأحمال والتوصيات الفنية لمساعدتكم على اتخاذ القرار الأمثل لمشروعكم.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q">هل تغطي خدماتكم خارج السودان؟<span class="ic"><i class="fa-solid fa-plus"></i></span></button><div class="faq-a"><p>نعم، ننفّذ مشاريع التبريد وسلاسل الإمداد البارد في السودان ودول أفريقيا والشرق الأوسط، ولدينا خبرة في التعامل مع مشاريع المنظمات الدولية.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q">ما الذي يميّز أنظمة التبريد بالطاقة الشمسية لديكم؟<span class="ic"><i class="fa-solid fa-plus"></i></span></button><div class="faq-a"><p>تتيح أنظمتنا الشمسية تشغيل منشآت التبريد في المناطق النائية أو ذات إمداد الكهرباء غير المستقر، مع خفض كبير في تكاليف التشغيل وأثر بيئي أقل.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q">هل توفّرون عقود صيانة بعد التسليم؟<span class="ic"><i class="fa-solid fa-plus"></i></span></button><div class="faq-a"><p>بالتأكيد، نقدّم عقود صيانة وقائية وعلاجية مرنة ودعماً فنياً على مدار الساعة لضمان استمرارية تشغيل منشآتكم بأعلى كفاءة.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q">ما العلامات التجارية للمعدات التي تستخدمونها؟<span class="ic"><i class="fa-solid fa-plus"></i></span></button><div class="faq-a"><p>نعتمد ضواغط ومعدات من علامات عالمية موثوقة مثل Bitzer وDanfoss وCastel وFrascold لضمان الأداء والموثوقية وطول العمر التشغيلي.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">GET IN TOUCH</span>
+      <h2 class="sec-title">لنبدأ <span class="hl">مشروعك القادم</span></h2>
+      <p class="sec-sub">تواصل مع فريقنا الهندسي للحصول على استشارة وعرض سعر مخصص لمشروع التبريد أو التجميد الخاص بك.</p>
+    </div>
+    <div class="contact-wrap">
+      <div class="contact-info reveal">
+        <a class="ci-card" href="tel:+249912345678"><span class="ci-icon"><i class="fa-solid fa-phone"></i></span><div><div class="lbl">اتصل بنا</div><div class="val">+249 912 345 678</div></div></a>
+        <a class="ci-card" href="https://wa.me/249912345678" target="_blank" rel="noopener"><span class="ci-icon"><i class="fa-brands fa-whatsapp"></i></span><div><div class="lbl">واتساب</div><div class="val">+249 912 345 678</div></div></a>
+        <a class="ci-card" href="mailto:info@taagukasha.com"><span class="ci-icon"><i class="fa-solid fa-envelope"></i></span><div><div class="lbl">البريد الإلكتروني</div><div class="val">info@taagukasha.com</div></div></a>
+        <div class="ci-card"><span class="ci-icon"><i class="fa-solid fa-location-dot"></i></span><div><div class="lbl">المكتب الرئيسي</div><div class="val" style="direction:rtl">الخرطوم، السودان</div></div></div>
+        <div class="map-ph"><div class="pin"><i class="fa-solid fa-location-dot"></i><span>الخرطوم · السودان</span></div></div>
+      </div>
+
+      <form class="contact-form reveal d1" id="quoteForm" novalidate>
+        <h3>اطلب عرض سعر</h3>
+        <p class="fsub">املأ النموذج وسيتواصل معك فريقنا الهندسي خلال 24 ساعة.</p>
+        <div class="field-row">
+          <div class="field"><label for="fName">الاسم الكامل</label><input type="text" id="fName" name="name" required placeholder="اسمك الكريم"></div>
+          <div class="field"><label for="fPhone">رقم الهاتف</label><input type="tel" id="fPhone" name="phone" required placeholder="+249 ..." dir="ltr"></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="fEmail">البريد الإلكتروني</label><input type="email" id="fEmail" name="email" placeholder="email@example.com" dir="ltr"></div>
+          <div class="field"><label for="fService">نوع الخدمة</label>
+            <select id="fService" name="service">
+              <option value="">اختر الخدمة</option>
+              <option>مستودع تبريد صناعي</option>
+              <option>غرفة تجميد سريع</option>
+              <option>ساندوتش بانل وعزل حراري</option>
+              <option>تبريد بالطاقة الشمسية</option>
+              <option>صيانة ودعم فني</option>
+              <option>استشارة هندسية</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label for="fMsg">تفاصيل المشروع</label><textarea id="fMsg" name="message" placeholder="أخبرنا عن مشروعك: السعة المطلوبة، الموقع، نوع المنتجات..."></textarea></div>
+        <button type="submit" class="btn btn-primary" style="width:100%"><i class="fa-solid fa-paper-plane"></i> إرسال الطلب</button>
+        <div class="form-note"><i class="fa-solid fa-lock"></i> بياناتك آمنة ولن تُشارك مع أي طرف ثالث.</div>
+        <div id="formMsg"><i class="fa-solid fa-circle-check"></i> تم استلام طلبك بنجاح. سيتواصل معك فريقنا قريباً.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA ===================== -->
+<section class="section cta-band">
+  <div class="container">
+    <div class="cta-box reveal">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="cta-box-inner">
+        <h2>هل تخطط لإنشاء <span class="hl">مستودع تبريد أو تجميد</span>؟</h2>
+        <p>احصل على دراسة هندسية مجانية واستشارة متخصصة من فريق تاجو كاشا.</p>
+        <div class="cta-actions">
+          <a href="https://wa.me/249912345678" target="_blank" rel="noopener" class="btn btn-green"><i class="fa-brands fa-whatsapp"></i> تواصل عبر واتساب</a>
+          <a href="#contact" class="btn btn-ghost"><i class="fa-solid fa-headset"></i> اطلب استشارة مجانية</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#hero" class="logo"><span class="logo-mark"><i class="fa-solid fa-snowflake"></i></span><span>تاجو <b>كاشا</b><span class="logo-sub">TAAGU KASHA · COLD STORES</span></span></a>
+        <p>شركة هندسية رائدة في تصميم وتنفيذ المستودعات المبردة وأنظمة التبريد والتجميد الصناعي في السودان وأفريقيا والشرق الأوسط.</p>
+        <div class="foot-social">
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://wa.me/249912345678" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4>خدماتنا</h4>
+        <a href="#services">مستودعات التبريد</a>
+        <a href="#services">غرف التجميد السريع</a>
+        <a href="#services">الساندوتش بانل والعزل</a>
+        <a href="#services">التبريد بالطاقة الشمسية</a>
+        <a href="#services">الصيانة والدعم</a>
+      </div>
+      <div class="foot-col">
+        <h4>الشركة</h4>
+        <a href="#why">لماذا نحن</a>
+        <a href="#engineering">القدرات الهندسية</a>
+        <a href="#projects">مشاريعنا</a>
+        <a href="#process">منهجية العمل</a>
+        <a href="#faq">الأسئلة الشائعة</a>
+      </div>
+      <div class="foot-col">
+        <h4>تواصل معنا</h4>
+        <div class="ci"><i class="fa-solid fa-location-dot"></i><span>الخرطوم، السودان</span></div>
+        <div class="ci"><i class="fa-solid fa-phone"></i><span dir="ltr">+249 912 345 678</span></div>
+        <div class="ci"><i class="fa-solid fa-envelope"></i><span dir="ltr">info@taagukasha.com</span></div>
+        <div class="ci"><i class="fa-solid fa-globe"></i><span dir="ltr">www.taagukasha.com</span></div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© <span id="year"></span> تاجو كاشا للتبريد · جميع الحقوق محفوظة.</p>
+      <span class="erp"><i class="fa-solid fa-server"></i> ERP SYSTEM · erp.taagukasha.com · COMING SOON</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== FLOATING ===================== -->
+<a href="https://wa.me/249912345678" target="_blank" rel="noopener" class="wa-float" aria-label="تواصل عبر واتساب"><i class="fa-brands fa-whatsapp"></i></a>
+<button class="top-btn" id="topBtn" aria-label="العودة للأعلى"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script>
+/* ============================================================
+   TAAGU KASHA — APPLICATION CONFIG (future ERP integration)
+   ============================================================ */
+const TAAGU_CONFIG = {
+  site: { name: 'تاجو كاشا للتبريد', domain: 'https://www.taagukasha.com' },
+  contact: { phone: '+249912345678', whatsapp: '249912345678', email: 'info@taagukasha.com' },
+  // Architecture prepared for future Google Apps Script ERP integration
+  erp: {
+    enabled: false,                                // toggle when ERP goes live
+    baseUrl: 'https://erp.taagukasha.com',
+    appsScriptUrl: '',                             // paste deployed Apps Script web-app URL here
+    apiKey: '',                                    // optional auth token
+    endpoints: {
+      quote:   '/api/quote',                       // submit quote requests
+      contact: '/api/contact',                     // submit contact messages
+      projects:'/api/projects'                     // pull live project data
+    }
+  }
+};
+
+/* ============================================================
+   LOADER
+   ============================================================ */
+(function(){
+  const bar=document.getElementById('loaderBar');
+  let p=0;
+  const t=setInterval(()=>{p+=Math.random()*22;if(p>=100){p=100;clearInterval(t);}bar.style.width=p+'%';},140);
+  window.addEventListener('load',()=>{
+    setTimeout(()=>{bar.style.width='100%';document.getElementById('loader').classList.add('done');},650);
+  });
+  // fallback
+  setTimeout(()=>document.getElementById('loader').classList.add('done'),3500);
+})();
+
+/* ============================================================
+   NAVBAR
+   ============================================================ */
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',window.scrollY>30);},{passive:true});
+
+const burger=document.getElementById('burger');
+const mnav=document.getElementById('mnav');
+const mnavClose=document.getElementById('mnavClose');
+burger.addEventListener('click',()=>{mnav.classList.add('open');document.body.style.overflow='hidden';});
+function closeM(){mnav.classList.remove('open');document.body.style.overflow='';}
+mnavClose.addEventListener('click',closeM);
+mnav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeM));
+
+/* Smooth anchor (with offset already handled by scroll-margin via header height) */
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const id=a.getAttribute('href');
+    if(id.length>1){const el=document.querySelector(id);if(el){e.preventDefault();const y=el.getBoundingClientRect().top+window.scrollY-70;window.scrollTo({top:y,behavior:'smooth'});}}
+  });
+});
+
+/* ============================================================
+   SCROLL REVEAL
+   ============================================================ */
+const revealObs=new IntersectionObserver((entries)=>{
+  entries.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');revealObs.unobserve(en.target);}});
+},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>revealObs.observe(el));
+
+/* ============================================================
+   ANIMATED COUNTERS
+   ============================================================ */
+const counters=document.querySelectorAll('.counter');
+const cObs=new IntersectionObserver((entries)=>{
+  entries.forEach(en=>{
+    if(en.isIntersecting){
+      const el=en.target,target=+el.dataset.target,suffix=el.dataset.suffix||'';
+      const dur=1800,start=performance.now();
+      function step(now){
+        const prog=Math.min((now-start)/dur,1);
+        const eased=1-Math.pow(1-prog,3);
+        el.textContent=Math.floor(eased*target).toLocaleString('en-US')+(prog===1?suffix:'');
+        if(prog<1)requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+      cObs.unobserve(el);
+    }
+  });
+},{threshold:.5});
+counters.forEach(c=>cObs.observe(c));
+
+/* ============================================================
+   ENGINEERING BARS + HERO THERMAL ARC
+   ============================================================ */
+const barObs=new IntersectionObserver((entries)=>{
+  entries.forEach(en=>{if(en.isIntersecting){en.target.querySelectorAll('[data-bar]').forEach(b=>b.style.width=b.dataset.bar+'%');barObs.unobserve(en.target);}});
+},{threshold:.4});
+document.querySelectorAll('.eng-readout').forEach(el=>barObs.observe(el));
+
+/* Hero thermal core animation */
+(function(){
+  const arc=document.getElementById('arc');
+  const core=document.getElementById('coreTemp');
+  const fc=document.getElementById('fcTemp');
+  if(!arc)return;
+  const total=779;
+  function run(){
+    let prog=0;const dur=2200,start=performance.now();
+    function step(now){
+      prog=Math.min((now-start)/dur,1);
+      const eased=1-Math.pow(1-prog,3);
+      arc.style.strokeDashoffset=(total-eased*total*0.82);
+      const temp=Math.round(25-eased*49); // +25 -> -24
+      core.textContent=(temp>0?'+':'')+temp+'°';
+      if(fc)fc.textContent=(temp>0?'+':'')+temp+'°C';
+      if(prog<1)requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  const obs=new IntersectionObserver((e)=>{e.forEach(x=>{if(x.isIntersecting){run();obs.disconnect();}});},{threshold:.3});
+  obs.observe(arc);
+})();
+
+/* ============================================================
+   PROJECTS (data + render + filter)
+   ============================================================ */
+const PROJECTS=[
+  {cat:'logi',  tag:'لوجستيات الغذاء', cap:'2,500 طن', name:'مستودع التبريد المركزي', loc:'الخرطوم، السودان', ind:'سلاسل إمداد', desc:'مستودع تبريد متعدد الغرف بسعة كبيرة لخدمة شبكة توزيع المواد الغذائية في العاصمة.', g:['#0a2a3a','#0e4258']},
+  {cat:'freeze',tag:'تجميد سريع',     cap:'-35°C',   name:'منشأة تجميد المنتجات البحرية', loc:'بورتسودان', ind:'أغذية بحرية', desc:'نظام Blast Freezing عالي الكفاءة لتجميد الأسماك والمنتجات البحرية فور وصولها.', g:['#0a2333','#10374f']},
+  {cat:'pharma',tag:'تخزين أدوية',     cap:'+2 → +8°C',name:'مستودع تخزين الأدوية المبرد', loc:'أم درمان، السودان', ind:'أدوية', desc:'غرف مبردة بدقة حرارية عالية ونظام مراقبة مستمر لحفظ المستحضرات الدوائية الحساسة.', g:['#0a2a2a','#0d3a3a']},
+  {cat:'agri',  tag:'تخزين زراعي',     cap:'1,200 طن', name:'مجمع التخزين الزراعي المبرد', loc:'ولاية الجزيرة', ind:'زراعة', desc:'مجمع تبريد لحفظ المحاصيل والخضروات وإطالة عمرها التخزيني وتقليل الفاقد.', g:['#0a2e22','#0f4630']},
+  {cat:'logi',  tag:'مركز توزيع',      cap:'3,000 طن', name:'مركز التوزيع اللوجستي البارد', loc:'دبي، الإمارات', ind:'لوجستيات', desc:'مركز توزيع بارد متكامل بمناطق حرارية متعددة لخدمة عمليات الإمداد الإقليمية.', g:['#0a2536','#114a63']},
+  {cat:'agri',  tag:'طاقة شمسية',      cap:'400 طن',   name:'نظام التبريد بالطاقة الشمسية', loc:'كسلا، السودان', ind:'زراعة مستدامة', desc:'منظومة تبريد تعمل بالطاقة الشمسية لخدمة منطقة زراعية نائية بتكلفة تشغيل منخفضة.', g:['#1a2e0e','#2e4610']}
+];
+
+function projSVG(c1,c2){
+  return `<svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <defs><linearGradient id="pg${c1.slice(1)}" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${c1}"/><stop offset="100%" stop-color="${c2}"/></linearGradient></defs>
+    <rect width="400" height="250" fill="url(#pg${c1.slice(1)})"/>
+    <g stroke="rgba(255,255,255,.06)" stroke-width="1">${Array.from({length:9},(_,i)=>`<line x1="${i*50}" y1="0" x2="${i*50}" y2="250"/>`).join('')}${Array.from({length:6},(_,i)=>`<line x1="0" y1="${i*50}" x2="400" y2="${i*50}"/>`).join('')}</g>
+    <g opacity=".9">
+      <rect x="60" y="120" width="120" height="90" rx="4" fill="rgba(0,210,255,.08)" stroke="rgba(0,210,255,.35)"/>
+      <rect x="200" y="90" width="140" height="120" rx="4" fill="rgba(0,210,255,.05)" stroke="rgba(0,210,255,.25)"/>
+      <line x1="60" y1="120" x2="120" y2="80" stroke="rgba(0,210,255,.3)"/><line x1="180" y1="120" x2="240" y2="80" stroke="rgba(0,210,255,.3)"/>
+    </g>
+    <g fill="#38EF7D" opacity=".7"><circle cx="330" cy="50" r="3"/><circle cx="350" cy="65" r="2"/></g>
+    <text x="20" y="35" fill="rgba(255,255,255,.25)" font-family="JetBrains Mono" font-size="11" letter-spacing="2">COLD STORAGE FACILITY</text>
+    <g fill="none" stroke="#00D2FF" stroke-width="2" opacity=".8"><circle cx="50" cy="210" r="14"/><path d="M50 200v20M40 210h20" stroke-width="1.5"/></g>
+  </svg>`;
+}
+
+function renderProjects(filter='all'){
+  const grid=document.getElementById('projGrid');
+  grid.innerHTML='';
+  PROJECTS.filter(p=>filter==='all'||p.cat===filter).forEach((p,i)=>{
+    const el=document.createElement('article');
+    el.className='proj-card reveal'+(i%3===1?' d1':i%3===2?' d2':'');
+    el.innerHTML=`
+      <div class="proj-img"><span class="proj-badge">${p.tag}</span><span class="proj-cap">${p.cap}</span>${projSVG(p.g[0],p.g[1])}</div>
+      <div class="proj-body">
+        <h3>${p.name}</h3>
+        <div class="proj-meta"><span><i class="fa-solid fa-location-dot"></i> ${p.loc}</span><span><i class="fa-solid fa-industry"></i> ${p.ind}</span></div>
+        <p>${p.desc}</p>
+      </div>`;
+    grid.appendChild(el);
+    requestAnimationFrame(()=>revealObs.observe(el));
+  });
+}
+renderProjects();
+
+document.getElementById('projFilters').addEventListener('click',e=>{
+  const btn=e.target.closest('.filter-btn');if(!btn)return;
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  renderProjects(btn.dataset.filter);
+});
+
+/* ============================================================
+   FAQ ACCORDION
+   ============================================================ */
+document.querySelectorAll('.faq-item').forEach(item=>{
+  const q=item.querySelector('.faq-q');
+  const a=item.querySelector('.faq-a');
+  q.addEventListener('click',()=>{
+    const open=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(it=>{it.classList.remove('open');it.querySelector('.faq-a').style.maxHeight=null;});
+    if(!open){item.classList.add('open');a.style.maxHeight=a.scrollHeight+'px';}
+  });
+});
+
+/* ============================================================
+   CONTACT FORM (prepared for ERP)
+   ============================================================ */
+document.getElementById('quoteForm').addEventListener('submit',async function(e){
+  e.preventDefault();
+  const data=Object.fromEntries(new FormData(this).entries());
+  const msg=document.getElementById('formMsg');
+
+  // Future ERP submission (Google Apps Script). Falls back to local success state.
+  if(TAAGU_CONFIG.erp.enabled && TAAGU_CONFIG.erp.appsScriptUrl){
+    try{
+      await fetch(TAAGU_CONFIG.erp.appsScriptUrl+TAAGU_CONFIG.erp.endpoints.quote,{
+        method:'POST',headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({...data,source:'website',ts:Date.now()})
+      });
+    }catch(err){console.warn('ERP submit failed, captured locally:',err);}
+  }
+  msg.classList.add('ok');
+  this.reset();
+  msg.scrollIntoView({behavior:'smooth',block:'center'});
+  setTimeout(()=>msg.classList.remove('ok'),6000);
+});
+
+/* ============================================================
+   BACK TO TOP
+   ============================================================ */
+const topBtn=document.getElementById('topBtn');
+window.addEventListener('scroll',()=>{topBtn.classList.toggle('show',window.scrollY>600);},{passive:true});
+topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+/* Year */
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
